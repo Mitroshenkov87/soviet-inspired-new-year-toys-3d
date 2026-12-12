@@ -118,6 +118,14 @@ Previews are renders from Tripo. The number in each file name matches the number
 | 76 | <img src="previews/76-modern-robot-grandma-tea.webp" width="140"> | Robot pouring tea for grandma | [`76-modern-robot-grandma-tea.glb`](models/76-modern-robot-grandma-tea.glb) |
 | 77 | <img src="previews/77-modern-robot-snowman.webp" width="140"> | Robot with snowmen friends | [`77-modern-robot-snowman.glb`](models/77-modern-robot-snowman.glb) |
 
+## Robots on Mars
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 78 | <img src="previews/78-robot-mars-snowman.webp" width="140"> | Robot and a Martian snowman | [`78-robot-mars-snowman.glb`](models/78-robot-mars-snowman.glb) |
+| 79 | <img src="previews/79-robots-mars-dome-party.webp" width="140"> | Two robots dancing in a Mars dome | [`79-robots-mars-dome-party.glb`](models/79-robots-mars-dome-party.glb) |
+| 80 | <img src="previews/80-robot-mars-rocket-arrival.webp" width="140"> | Robot arriving on Mars with a tree | [`80-robot-mars-rocket-arrival.glb`](models/80-robot-mars-rocket-arrival.glb) |
+
 ## How to download
 
 - **One model:** open the file in `models/` and click *Download raw file*.
