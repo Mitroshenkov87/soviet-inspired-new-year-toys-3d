@@ -126,9 +126,9 @@ Previews are renders from Tripo. The number in each file name matches the number
 | 79 | <img src="previews/79-robots-mars-dome-party.webp" width="140"> | Two robots dancing in a Mars dome | [`79-robots-mars-dome-party.glb`](models/79-robots-mars-dome-party.glb) |
 | 80 | <img src="previews/80-robot-mars-rocket-arrival.webp" width="140"> | Robot arriving on Mars with a tree | [`80-robot-mars-rocket-arrival.glb`](models/80-robot-mars-rocket-arrival.glb) |
 
-## Printable models (resin, Anycubic Photon Mono 4 Ultra)
+## Printable models (resin)
 
-Separate geometry-only versions made for resin printing. Each file is a single watertight (manifold) solid, reduced to about 400k triangles (~20 MB) and already scaled in millimetres to fit the Photon Mono 4 Ultra build plate (153.4 × 87 × 165 mm). Ornaments have a thick hanging loop molded into the body; figurines stand on a flat base.
+Separate geometry-only versions made for resin printing. Each file is a single watertight (manifold) solid, reduced to about 400k triangles (~20 MB) and already scaled in millimetres to fit a typical small resin printer — for example, the Anycubic Photon Mono 4 Ultra (build volume 153.4 × 87 × 165 mm). Ornaments have a thick hanging loop molded into the body; figurines stand on a flat base.
 
 Printing tips:
 
