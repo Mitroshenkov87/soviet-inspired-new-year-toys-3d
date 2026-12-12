@@ -2,7 +2,7 @@
 
 > **These are not scans of real vintage toys.** All models are new works, AI-generated in 2026 from text descriptions, imitating the style of mid-century Soviet New Year decorations.
 
-A growing collection of 3D models inspired by the glass tree ornaments and New Year figurines of the 1950s–70s: glass baubles and little animals, Ded Moroz (Grandfather Frost) and Snegurochka (the Snow Maiden), the space age, and friendly retro robots helping people celebrate the New Year.
+A growing collection of 3D models inspired by the glass tree ornaments and New Year figurines of the 1950s–70s: glass baubles and little animals, Ded Moroz (Grandfather Frost) and Snegurochka (the Snow Maiden), the space age old and new, and friendly robots — retro and modern — helping people celebrate the New Year.
 
 - **Format:** GLB (binary glTF) with textures; geometry compressed with `EXT_meshopt_compression`. Opens in Blender, Windows 3D Viewer and any online glTF viewer.
 - **Made with:** text-to-3D generation in Tripo Studio (HD v3.5).
@@ -88,6 +88,35 @@ Previews are renders from Tripo. The number in each file name matches the number
 | 50 | <img src="previews/50-robot-girl-skating.webp" width="140"> | Robot and girl ice skating | [`50-robot-girl-skating.glb`](models/50-robot-girl-skating.glb) |
 | 54 | <img src="previews/54-robot-grandma-cookies.webp" width="140"> | Robot and grandma baking cookies | [`54-robot-grandma-cookies.glb`](models/54-robot-grandma-cookies.glb) |
 | 57 | <img src="previews/57-robot-accordion-dance.webp" width="140"> | Robot with accordion and dancing kids | [`57-robot-accordion-dance.glb`](models/57-robot-accordion-dance.glb) |
+
+## New space age
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 59 | <img src="previews/59-reusable-rocket-landing.webp" width="140"> | Reusable rocket landing on a snowy pad | [`59-reusable-rocket-landing.glb`](models/59-reusable-rocket-landing.glb) |
+| 60 | <img src="previews/60-spaceship-with-tree.webp" width="140"> | Spaceship with a tree in the porthole | [`60-spaceship-with-tree.glb`](models/60-spaceship-with-tree.glb) |
+| 61 | <img src="previews/61-mars-ball.webp" width="140"> | Mars ball with domes and a greenhouse | [`61-mars-ball.glb`](models/61-mars-ball.glb) |
+| 62 | <img src="previews/62-ded-moroz-robot-mars.webp" width="140"> | Ded Moroz and robot on Mars | [`62-ded-moroz-robot-mars.glb`](models/62-ded-moroz-robot-mars.glb) |
+| 63 | <img src="previews/63-steel-rocketplane.webp" width="140"> | Steel rocketplane | [`63-steel-rocketplane.glb`](models/63-steel-rocketplane.glb) |
+| 64 | <img src="previews/64-snegurochka-cosmonaut.webp" width="140"> | Snegurochka as a cosmonaut | [`64-snegurochka-cosmonaut.glb`](models/64-snegurochka-cosmonaut.glb) |
+| 65 | <img src="previews/65-mars-rover.webp" width="140"> | Mars rover with a gift | [`65-mars-rover.glb`](models/65-mars-rover.glb) |
+| 66 | <img src="previews/66-rocket-launch-snow.webp" width="140"> | Rocket on a snowy launch pad | [`66-rocket-launch-snow.glb`](models/66-rocket-launch-snow.glb) |
+| 67 | <img src="previews/67-kids-wave-rocket.webp" width="140"> | Kids waving at a rocket | [`67-kids-wave-rocket.glb`](models/67-kids-wave-rocket.glb) |
+| 68 | <img src="previews/68-tinsel-tail-rocket.webp" width="140"> | Rocket with a tinsel tail <br><sub>the tinsel grew from the nose, not the engine</sub> | [`68-tinsel-tail-rocket.glb`](models/68-tinsel-tail-rocket.glb) |
+| 69 | <img src="previews/69-robot-space-station-tree.webp" width="140"> | New Year on a space station | [`69-robot-space-station-tree.glb`](models/69-robot-space-station-tree.glb) |
+| 70 | <img src="previews/70-mars-greenhouse.webp" width="140"> | Martian greenhouse with a tree | [`70-mars-greenhouse.glb`](models/70-mars-greenhouse.glb) |
+
+## Modern robot friend
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 71 | <img src="previews/71-modern-robot.webp" width="140"> | Modern robot ornament | [`71-modern-robot.glb`](models/71-modern-robot.glb) |
+| 72 | <img src="previews/72-modern-robot-kids-tree.webp" width="140"> | Robot helping kids decorate the tree | [`72-modern-robot-kids-tree.glb`](models/72-modern-robot-kids-tree.glb) |
+| 73 | <img src="previews/73-modern-robot-skating.webp" width="140"> | Robot ice skating with a boy | [`73-modern-robot-skating.glb`](models/73-modern-robot-skating.glb) |
+| 74 | <img src="previews/74-modern-robot-gift-sled.webp" width="140"> | Robot pulling a gift sled | [`74-modern-robot-gift-sled.glb`](models/74-modern-robot-gift-sled.glb) |
+| 75 | <img src="previews/75-modern-robot-rocket.webp" width="140"> | Robot in a little rocket | [`75-modern-robot-rocket.glb`](models/75-modern-robot-rocket.glb) |
+| 76 | <img src="previews/76-modern-robot-grandma-tea.webp" width="140"> | Robot pouring tea for grandma | [`76-modern-robot-grandma-tea.glb`](models/76-modern-robot-grandma-tea.glb) |
+| 77 | <img src="previews/77-modern-robot-snowman.webp" width="140"> | Robot with snowmen friends | [`77-modern-robot-snowman.glb`](models/77-modern-robot-snowman.glb) |
 
 ## How to download
 
