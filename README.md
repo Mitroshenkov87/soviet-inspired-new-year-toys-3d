@@ -126,6 +126,30 @@ Previews are renders from Tripo. The number in each file name matches the number
 | 79 | <img src="previews/79-robots-mars-dome-party.webp" width="140"> | Two robots dancing in a Mars dome | [`79-robots-mars-dome-party.glb`](models/79-robots-mars-dome-party.glb) |
 | 80 | <img src="previews/80-robot-mars-rocket-arrival.webp" width="140"> | Robot arriving on Mars with a tree | [`80-robot-mars-rocket-arrival.glb`](models/80-robot-mars-rocket-arrival.glb) |
 
+## Printable models (resin, Anycubic Photon Mono 4 Ultra)
+
+Separate geometry-only versions made for resin printing. Each file is a single watertight (manifold) solid, reduced to about 400k triangles (~20 MB) and already scaled in millimetres to fit the Photon Mono 4 Ultra build plate (153.4 × 87 × 165 mm). Ornaments have a thick hanging loop molded into the body; figurines stand on a flat base.
+
+Printing tips:
+
+- The models are **solid**. Hollow them in your slicer (Anycubic Photon Workshop, Lychee, Chitubox) with a 1.5–2 mm wall and add drain holes, or print small pieces solid.
+- Add supports and tilt ornaments 30–45°; print figurines upright or slightly tilted on supports, not flat on the plate.
+- Any size can be scaled up or down in the slicer; the sizes below (W × D × H, mm) are just a starting point.
+- Previews are untextured renders from Tripo.
+
+| # | Preview | Name | Size, mm | File |
+|---|---|---|---|---|
+| 81 | <img src="print/previews/81-print-pinecone.webp" width="140"> | Pine cone ornament | 45 × 47 × 60 | [`81-print-pinecone.stl`](print/stl/81-print-pinecone.stl) |
+| 82 | <img src="print/previews/82-print-modern-robot.webp" width="140"> | Modern robot friend ornament | 31 × 44 × 60 | [`82-print-modern-robot.stl`](print/stl/82-print-modern-robot.stl) |
+| 83 | <img src="print/previews/83-print-retro-rocket.webp" width="140"> | Retro rocket ornament | 27 × 26 × 70 | [`83-print-retro-rocket.stl`](print/stl/83-print-retro-rocket.stl) |
+| 84 | <img src="print/previews/84-print-snowman.webp" width="140"> | Snowman with broom | 65 × 67 × 70 | [`84-print-snowman.stl`](print/stl/84-print-snowman.stl) |
+| 85 | <img src="print/previews/85-print-robot-mars-snowman.webp" width="140"> | Robot building a snowman on Mars | 80 × 80 × 54 | [`85-print-robot-mars-snowman.stl`](print/stl/85-print-robot-mars-snowman.stl) |
+| 86 | <img src="print/previews/86-print-ded-moroz.webp" width="140"> | Ded Moroz (Grandfather Frost) | 49 × 57 × 85 | [`86-print-ded-moroz.stl`](print/stl/86-print-ded-moroz.stl) |
+| 87 | <img src="print/previews/87-print-snegurochka.webp" width="140"> | Snegurochka (Snow Maiden) | 62 × 62 × 80 | [`87-print-snegurochka.stl`](print/stl/87-print-snegurochka.stl) |
+| 88 | <img src="print/previews/88-print-mars-ball.webp" width="140"> | Mars ball with tiny settlement | 52 × 50 × 60 | [`88-print-mars-ball.stl`](print/stl/88-print-mars-ball.stl) |
+| 89 | <img src="print/previews/89-print-owl.webp" width="140"> | Owl on a branch | 33 × 45 × 60 | [`89-print-owl.stl`](print/stl/89-print-owl.stl) |
+| 90 | <img src="print/previews/90-print-robot-gift-sled.webp" width="140"> | Robot with a gift sled | 68 × 76 × 60 | [`90-print-robot-gift-sled.stl`](print/stl/90-print-robot-gift-sled.stl) |
+
 ## How to download
 
 - **One model:** open the file in `models/` and click *Download raw file*.
