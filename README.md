@@ -1,0 +1,101 @@
+# Soviet-inspired New Year Toys (3D)
+
+> **These are not scans of real vintage toys.** All models are new works, AI-generated in 2026 from text descriptions, imitating the style of mid-century Soviet New Year decorations.
+
+A growing collection of 3D models inspired by the glass tree ornaments and New Year figurines of the 1950s–70s: glass baubles and little animals, Ded Moroz (Grandfather Frost) and Snegurochka (the Snow Maiden), the space age, and friendly retro robots helping people celebrate the New Year.
+
+- **Format:** GLB (binary glTF) with textures; geometry compressed with `EXT_meshopt_compression`. Opens in Blender, Windows 3D Viewer and any online glTF viewer.
+- **Made with:** text-to-3D generation in Tripo Studio (HD v3.5).
+- **License:** [CC0 1.0](LICENSE) — public domain. Use it for anything, no attribution required.
+
+Previews are renders from Tripo. The number in each file name matches the number in the tables below. A few models come in two versions: the first one is kept for completeness, the second one is the improved version.
+
+
+## Glass tree ornaments
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 01 | <img src="previews/01-pinecone.webp" width="140"> | Glass pine cone | [`01-pinecone.glb`](models/01-pinecone.glb) |
+| 05 | <img src="previews/05-clock.webp" width="140"> | Clock ball (v1) <br><sub>hands not at midnight; see #48</sub> | [`05-clock.glb`](models/05-clock.glb) |
+| 06 | <img src="previews/06-icicle.webp" width="140"> | Icicle | [`06-icicle.glb`](models/06-icicle.glb) |
+| 07 | <img src="previews/07-corn.webp" width="140"> | Corn cob | [`07-corn.glb`](models/07-corn.glb) |
+| 09 | <img src="previews/09-painted-ball.webp" width="140"> | Painted ball with winter house | [`09-painted-ball.glb`](models/09-painted-ball.glb) |
+| 14 | <img src="previews/14-snowman.webp" width="140"> | Snowman | [`14-snowman.glb`](models/14-snowman.glb) |
+| 15 | <img src="previews/15-bunny.webp" width="140"> | Bunny with carrot | [`15-bunny.glb`](models/15-bunny.glb) |
+| 16 | <img src="previews/16-squirrel.webp" width="140"> | Squirrel with nut | [`16-squirrel.glb`](models/16-squirrel.glb) |
+| 17 | <img src="previews/17-snow-house.webp" width="140"> | Snowy log cabin | [`17-snow-house.glb`](models/17-snow-house.glb) |
+| 26 | <img src="previews/26-lantern.webp" width="140"> | Lantern | [`26-lantern.glb`](models/26-lantern.glb) |
+| 27 | <img src="previews/27-tree-topper.webp" width="140"> | Sunburst tree topper | [`27-tree-topper.glb`](models/27-tree-topper.glb) |
+| 28 | <img src="previews/28-mushroom.webp" width="140"> | Fly agaric on a clip | [`28-mushroom.glb`](models/28-mushroom.glb) |
+| 33 | <img src="previews/33-owl.webp" width="140"> | Owl | [`33-owl.glb`](models/33-owl.glb) |
+| 34 | <img src="previews/34-fox.webp" width="140"> | Fox | [`34-fox.glb`](models/34-fox.glb) |
+| 35 | <img src="previews/35-bear-cub.webp" width="140"> | Bear cub with gift | [`35-bear-cub.glb`](models/35-bear-cub.glb) |
+| 36 | <img src="previews/36-snowflake.webp" width="140"> | Snowflake | [`36-snowflake.glb`](models/36-snowflake.glb) |
+| 37 | <img src="previews/37-tram.webp" width="140"> | Snowy tram | [`37-tram.glb`](models/37-tram.glb) |
+| 39 | <img src="previews/39-kitten.webp" width="140"> | Kitten with yarn | [`39-kitten.glb`](models/39-kitten.glb) |
+| 42 | <img src="previews/42-hedgehog.webp" width="140"> | Hedgehog (v1) <br><sub>has an unwanted backdrop; see #44</sub> | [`42-hedgehog.glb`](models/42-hedgehog.glb) |
+| 43 | <img src="previews/43-bell.webp" width="140"> | Bell | [`43-bell.glb`](models/43-bell.glb) |
+| 44 | <img src="previews/44-hedgehog-v2.webp" width="140"> | Hedgehog (v2) | [`44-hedgehog-v2.glb`](models/44-hedgehog-v2.glb) |
+| 45 | <img src="previews/45-penguin.webp" width="140"> | Penguin | [`45-penguin.glb`](models/45-penguin.glb) |
+| 48 | <img src="previews/48-clock-v2.webp" width="140"> | Clock (v2) | [`48-clock-v2.glb`](models/48-clock-v2.glb) |
+| 51 | <img src="previews/51-pear.webp" width="140"> | Pear | [`51-pear.glb`](models/51-pear.glb) |
+| 52 | <img src="previews/52-matryoshka.webp" width="140"> | Matryoshka | [`52-matryoshka.glb`](models/52-matryoshka.glb) |
+| 55 | <img src="previews/55-firebird.webp" width="140"> | Firebird on a clip | [`55-firebird.glb`](models/55-firebird.glb) |
+| 56 | <img src="previews/56-gnome.webp" width="140"> | Gnome with lantern | [`56-gnome.glb`](models/56-gnome.glb) |
+| 58 | <img src="previews/58-teremok.webp" width="140"> | Fairy-tale tower house | [`58-teremok.glb`](models/58-teremok.glb) |
+
+## Figurines and holiday table
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 02 | <img src="previews/02-ded-moroz.webp" width="140"> | Ded Moroz (v1) <br><sub>first version, looks more like Santa; see #25</sub> | [`02-ded-moroz.glb`](models/02-ded-moroz.glb) |
+| 03 | <img src="previews/03-snegurochka.webp" width="140"> | Snegurochka (Snow Maiden) | [`03-snegurochka.glb`](models/03-snegurochka.glb) |
+| 10 | <img src="previews/10-ded-moroz-and-santa.webp" width="140"> | Ded Moroz and Santa as friends | [`10-ded-moroz-and-santa.glb`](models/10-ded-moroz-and-santa.glb) |
+| 25 | <img src="previews/25-ded-moroz-v2.webp" width="140"> | Ded Moroz (v2) | [`25-ded-moroz-v2.glb`](models/25-ded-moroz-v2.glb) |
+| 29 | <img src="previews/29-tangerines.webp" width="140"> | Tangerines in crystal bowl | [`29-tangerines.glb`](models/29-tangerines.glb) |
+| 30 | <img src="previews/30-cracker.webp" width="140"> | Party popper (v1) <br><sub>lying on its side; see #46</sub> | [`30-cracker.glb`](models/30-cracker.glb) |
+| 31 | <img src="previews/31-decorated-tree.webp" width="140"> | Decorated tree | [`31-decorated-tree.glb`](models/31-decorated-tree.glb) |
+| 32 | <img src="previews/32-samovar.webp" width="140"> | Samovar | [`32-samovar.glb`](models/32-samovar.glb) |
+| 46 | <img src="previews/46-cracker-v2.webp" width="140"> | Party popper (v2) | [`46-cracker-v2.glb`](models/46-cracker-v2.glb) |
+| 49 | <img src="previews/49-troika.webp" width="140"> | Horses with sleigh | [`49-troika.glb`](models/49-troika.glb) |
+
+## Space and techno-optimism
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 04 | <img src="previews/04-cosmonaut.webp" width="140"> | Glass cosmonaut | [`04-cosmonaut.glb`](models/04-cosmonaut.glb) |
+| 08 | <img src="previews/08-rocket.webp" width="140"> | Rocket | [`08-rocket.glb`](models/08-rocket.glb) |
+| 18 | <img src="previews/18-satellite.webp" width="140"> | Satellite (v1) <br><sub>short antennas; see #47</sub> | [`18-satellite.glb`](models/18-satellite.glb) |
+| 19 | <img src="previews/19-moon-rover.webp" width="140"> | Moon rover | [`19-moon-rover.glb`](models/19-moon-rover.glb) |
+| 20 | <img src="previews/20-space-station.webp" width="140"> | Space station | [`20-space-station.glb`](models/20-space-station.glb) |
+| 23 | <img src="previews/23-airship.webp" width="140"> | Balloon airship with lights | [`23-airship.glb`](models/23-airship.glb) |
+| 47 | <img src="previews/47-sputnik-v2.webp" width="140"> | Satellite (v2) | [`47-sputnik-v2.glb`](models/47-sputnik-v2.glb) |
+| 53 | <img src="previews/53-space-dog.webp" width="140"> | Space dog | [`53-space-dog.glb`](models/53-space-dog.glb) |
+
+## Friendship of people and robots
+
+| # | Preview | Name | File |
+|---|---|---|---|
+| 11 | <img src="previews/11-robot-ornament.webp" width="140"> | Glass retro robot | [`11-robot-ornament.glb`](models/11-robot-ornament.glb) |
+| 12 | <img src="previews/12-robot-and-boy-tree.webp" width="140"> | Robot and boy decorating a tree | [`12-robot-and-boy-tree.glb`](models/12-robot-and-boy-tree.glb) |
+| 13 | <img src="previews/13-robot-and-girl-sled.webp" width="140"> | Robot pulling a gift sled with a girl | [`13-robot-and-girl-sled.glb`](models/13-robot-and-girl-sled.glb) |
+| 21 | <img src="previews/21-moon-tree.webp" width="140"> | Tree on the Moon | [`21-moon-tree.glb`](models/21-moon-tree.glb) |
+| 22 | <img src="previews/22-girl-robot-telescope.webp" width="140"> | Girl and robot with telescope | [`22-girl-robot-telescope.glb`](models/22-girl-robot-telescope.glb) |
+| 24 | <img src="previews/24-robot-ded-moroz.webp" width="140"> | Robot as Ded Moroz | [`24-robot-ded-moroz.glb`](models/24-robot-ded-moroz.glb) |
+| 38 | <img src="previews/38-robot-boy-snowman.webp" width="140"> | Robot and boy building a snowman | [`38-robot-boy-snowman.glb`](models/38-robot-boy-snowman.glb) |
+| 40 | <img src="previews/40-robot-reading-tales.webp" width="140"> | Robot reading fairy tales | [`40-robot-reading-tales.glb`](models/40-robot-reading-tales.glb) |
+| 41 | <img src="previews/41-robot-grandpa-garland.webp" width="140"> | Robot and grandpa with garland | [`41-robot-grandpa-garland.glb`](models/41-robot-grandpa-garland.glb) |
+| 50 | <img src="previews/50-robot-girl-skating.webp" width="140"> | Robot and girl ice skating | [`50-robot-girl-skating.glb`](models/50-robot-girl-skating.glb) |
+| 54 | <img src="previews/54-robot-grandma-cookies.webp" width="140"> | Robot and grandma baking cookies | [`54-robot-grandma-cookies.glb`](models/54-robot-grandma-cookies.glb) |
+| 57 | <img src="previews/57-robot-accordion-dance.webp" width="140"> | Robot with accordion and dancing kids | [`57-robot-accordion-dance.glb`](models/57-robot-accordion-dance.glb) |
+
+## How to download
+
+- **One model:** open the file in `models/` and click *Download raw file*.
+- **Everything:** green **Code → Download ZIP** button at the top of the page, or
+
+```bash
+git clone https://github.com/Mitroshenkov87/soviet-inspired-new-year-toys-3d.git
+```
+
+To open a GLB file: Blender (*File → Import → glTF 2.0*), the built-in 3D Viewer on Windows, or any online glTF viewer.
