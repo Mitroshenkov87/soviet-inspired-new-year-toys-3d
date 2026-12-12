@@ -149,6 +149,16 @@ Printing tips:
 | 88 | <img src="print/previews/88-print-mars-ball.webp" width="140"> | Mars ball with tiny settlement | 52 × 50 × 60 | [`88-print-mars-ball.stl`](print/stl/88-print-mars-ball.stl) |
 | 89 | <img src="print/previews/89-print-owl.webp" width="140"> | Owl on a branch | 33 × 45 × 60 | [`89-print-owl.stl`](print/stl/89-print-owl.stl) |
 | 90 | <img src="print/previews/90-print-robot-gift-sled.webp" width="140"> | Robot with a gift sled | 68 × 76 × 60 | [`90-print-robot-gift-sled.stl`](print/stl/90-print-robot-gift-sled.stl) |
+| 91 | <img src="print/previews/91-print-robot-astronaut.webp" width="140"> | Robot astronaut ornament | 32 × 59 × 60 | [`91-print-robot-astronaut.stl`](print/stl/91-print-robot-astronaut.stl) |
+| 92 | <img src="print/previews/92-print-rocket-launch.webp" width="140"> | Rocket lift-off figurine | 44 × 44 × 75 | [`92-print-rocket-launch.stl`](print/stl/92-print-rocket-launch.stl) |
+| 93 | <img src="print/previews/93-print-mars-rover.webp" width="140"> | Rover with a gift on Mars | 77 × 78 × 80 | [`93-print-mars-rover.stl`](print/stl/93-print-mars-rover.stl) |
+| 94 | <img src="print/previews/94-print-mars-dome-robots.webp" width="140"> | Robots under a Martian dome | 80 × 78 × 56 | [`94-print-mars-dome-robots.stl`](print/stl/94-print-mars-dome-robots.stl) |
+| 95 | <img src="print/previews/95-print-rocketplane.webp" width="140"> | Rocketplane ornament | 61 × 80 × 38 | [`95-print-rocketplane.stl`](print/stl/95-print-rocketplane.stl) |
+| 96 | <img src="print/previews/96-print-robot-ded-moroz-mars.webp" width="140"> | Robot Ded Moroz on Mars | 69 × 69 × 80 | [`96-print-robot-ded-moroz-mars.stl`](print/stl/96-print-robot-ded-moroz-mars.stl) |
+| 97 | <img src="print/previews/97-print-satellite-star-topper.webp" width="140"> | Satellite star tree topper (with socket) | 31 × 71 × 80 | [`97-print-satellite-star-topper.stl`](print/stl/97-print-satellite-star-topper.stl) |
+| 98 | <img src="print/previews/98-print-robot-kids-rocket.webp" width="140"> | Robot and kids watching a rocket | 80 × 80 × 65 | [`98-print-robot-kids-rocket.stl`](print/stl/98-print-robot-kids-rocket.stl) |
+| 99 | <img src="print/previews/99-print-mars-globe.webp" width="140"> | Robot on a little planet ornament | 34 × 47 × 70 | [`99-print-mars-globe.stl`](print/stl/99-print-mars-globe.stl) |
+| 100 | <img src="print/previews/100-print-robot-decorating-rocket.webp" width="140"> | Robot decorating a rocket like a tree | 77 × 78 × 80 | [`100-print-robot-decorating-rocket.stl`](print/stl/100-print-robot-decorating-rocket.stl) |
 
 ## How to download
 
